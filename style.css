@@ -1,0 +1,721 @@
+@import url("https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap");
+* {
+  border: none;
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  outline: none;
+  text-decoration: none;
+  font-family: "Lora", serif;
+}
+
+header {
+  background-image: url(./css/images/7.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: top;
+  width: 100vw;
+  height: 700px;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  position: absolute;
+  width: 100%;
+}
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  margin-right: 70px;
+  margin-top: 30px;
+}
+nav h3 {
+  margin-left: 70px;
+  margin-top: 20px;
+  font-weight: bolder;
+}
+nav ul a {
+  text-decoration: none;
+  color: black;
+  font-weight: bolder;
+  padding: 5px;
+}
+nav ul :hover {
+  color: rgba(245, 245, 245, 0.692);
+  background-color: rgba(2, 12, 9, 0.144);
+  transition: 0.4s;
+  border-radius: 15px;
+}
+
+.welcome-text {
+  text-align: center;
+  transform: translateY(320px);
+  color: whitesmoke;
+  font-weight: bolder;
+}
+.welcome-text::after {
+  content: "";
+  animation-duration: 8s;
+  animation-name: text;
+  animation-fill-mode: both;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease;
+}
+@keyframes text {
+  0% {
+    content: "|";
+  }
+
+  1.6% {
+    content: "D|";
+  }
+
+  3.2% {
+    content: "DE|";
+  }
+
+  4.8% {
+    content: "DES|";
+  }
+
+  6.4% {
+    content: "DESI|";
+  }
+
+  8% {
+    content: "DESIG|";
+  }
+
+  9.6% {
+    content: "DESIGN|";
+  }
+
+  11.2% {
+    content: "DESIGNE|";
+  }
+
+  12.8% {
+    content: "DESIGNER|";
+  }
+
+  14.4% {
+    content: "DESIGNE|";
+  }
+
+  16% {
+    content: "DESIGN|";
+  }
+
+  17.6% {
+    content: "DESIG|";
+  }
+
+  19.2% {
+    content: "DESI|";
+  }
+
+  20.8% {
+    content: "DES|";
+  }
+
+  22.4% {
+    content: "DE|";
+  }
+
+  24% {
+    content: "D|";
+  }
+
+  25.6% {
+    content: "|";
+  }
+
+  27.2% {
+    content: "D|";
+  }
+
+  28.8% {
+    content: "DE|";
+  }
+
+  30.4% {
+    content: "DEV|";
+  }
+
+  32% {
+    content: "DEVE|";
+  }
+
+  33.6% {
+    content: "DEVEL|";
+  }
+
+  35.2% {
+    content: "DEVELO|";
+  }
+
+  36.8% {
+    content: "DEVELOP|";
+  }
+
+  39.4% {
+    content: "DEVELOPE|";
+  }
+
+  41% {
+    content: "DEVELOPER|";
+  }
+
+  42.6% {
+    content: "DEVELOPE|";
+  }
+
+  44.2% {
+    content: "DEVELOP|";
+  }
+
+  45.8% {
+    content: "DEVELO|";
+  }
+
+  47.4% {
+    content: "DEVEL|";
+  }
+
+  49% {
+    content: "DEVE|";
+  }
+
+  50.6% {
+    content: "DEV|";
+  }
+
+  52.2% {
+    content: "DE|";
+  }
+
+  53.8% {
+    content: "D|";
+  }
+
+  55.4% {
+    content: "|";
+  }
+
+  57% {
+    content: "L|";
+  }
+
+  58.6% {
+    content: "LA|";
+  }
+
+  60.2% {
+    content: "LAR|";
+  }
+
+  61.8% {
+    content: "LARR|";
+  }
+
+  63.4% {
+    content: "LARRY|";
+  }
+
+  65% {
+    content: "LARRYD|";
+  }
+
+  66.6% {
+    content: "LARRYDAN|";
+  }
+
+  68.2% {
+    content: "LARRYDANI|";
+  }
+
+  70.8% {
+    content: "LARRYDANIE|";
+  }
+
+  72.4% {
+    content: "LARRYDANIEL|";
+  }
+
+  74% {
+    content: "LARRYDANIELS|";
+  }
+
+  75.6% {
+    content: "LARRYDANIEL|";
+  }
+
+  77.2% {
+    content: "LARRYDANIE|";
+  }
+
+  78.8% {
+    content: "LARRYDANI|";
+  }
+
+  79.4% {
+    content: "LARRYDAN|";
+  }
+
+  81% {
+    content: "LARRYDA|";
+  }
+
+  82.6% {
+    content: "LARRYD|";
+  }
+
+  84.2% {
+    content: "LARRY|";
+  }
+
+  85.8% {
+    content: "LARR|";
+  }
+
+  89% {
+    content: "LAR|";
+  }
+
+  92% {
+    content: "LA|";
+  }
+
+  95% {
+    content: "L|";
+  }
+
+  100% {
+    content: "|";
+  }
+}
+
+.icons {
+  transform: translate(565px, 350px);
+  color: aliceblue;
+}
+.icons .icons-trans {
+  width: 20px;
+  height: 20px;
+}
+.icons .icons-trans :hover {
+  color: black;
+  background-color: whitesmoke;
+  transition: 0.3s ease;
+}
+
+.about-container {
+  width: 100%;
+  margin-top: 150px;
+  display: flex;
+}
+.about-container .img img {
+  width: 400px;
+  height: 470px;
+  margin-left: 60px;
+}
+.about-container .content {
+  width: 50%;
+  transform: translate(200px, 100px);
+}
+.content h2,
+.content h5 {
+  transform: translate(90px, 10px);
+}
+.content h2 {
+  font-weight: bolder;
+}
+.content h5 {
+  font-weight: lighter;
+  color: rgba(0, 0, 0, 0.479);
+}
+.content p {
+  width: 80%;
+  line-height: 27px;
+  margin-top: 30px;
+}
+.content p span {
+  font-weight: bold;
+}
+.content .btns {
+  transform: translateX(90px);
+  margin-top: 40px;
+}
+.content .btns .cv {
+  color: whitesmoke;
+  background-color: black;
+  padding: 6px 24px;
+  width: 152px;
+  border-radius: 10px;
+}
+.content .btns .cv:hover {
+  color: black;
+  background-color: whitesmoke;
+  transition: 0.4s;
+}
+.content .btns .contact {
+  color: black;
+  background-color: whitesmoke;
+  padding: 6px 20px;
+  width: 131px;
+  border-radius: 10px;
+}
+.content .btns .contact:hover {
+  color: whitesmoke;
+  background-color: black;
+  transition: 0.4s;
+}
+
+.service-container .a,
+.b,
+.c,
+.d,
+.e,
+.f {
+  width: 282px;
+  height: 272px;
+  background-color: white;
+  border-radius: 10px;
+}
+.service-container .service-content1 {
+  display: flex;
+  margin-left: 20px;
+  justify-content: space-evenly;
+}
+
+.service-container .service-content1 div h3,
+p,
+.service-content2 div h3,
+p {
+  text-align: center;
+  margin: 15px 0px;
+}
+.service-container .service-content1 div h3,
+.service-content2 div h3 {
+  font-weight: bolder;
+}
+.service-container .service-content1 div p,
+.service-content2 div p {
+  width: 80%;
+  margin-left: 25px;
+}
+
+.service-container .service-content2 {
+  display: flex;
+  margin-left: 20px;
+  justify-content: space-evenly;
+  margin-top: 50px;
+}
+
+.service-container .service-content1 .service-icon,
+.service-content2 .service-icon {
+  width: 30px;
+  height: 30px;
+  background-color: rgba(128, 128, 128, 0.137);
+  padding: 10px;
+  margin-top: 15px;
+  border-radius: 50%;
+  transform: translateX(110px);
+}
+.service-container .service-content1 .service-icon:hover,
+.service-content2 .service-icon:hover {
+  color: white;
+  background-color: black;
+  transition: 0.4s ease;
+}
+
+.service-container {
+  background-color: whitesmoke;
+  margin-top: 150px;
+  height: 720px;
+}
+.service-container h1 {
+  text-align: center;
+  margin: 40px 0px;
+  font-weight: bolder;
+  font-size: 45px;
+}
+
+.works-content .content1 img {
+  width: 305px;
+  height: 250px;
+  margin: 40px 30px;
+}
+.works-content .content2 img {
+  width: 305px;
+  height: 250px;
+  margin: 40px 30px;
+}
+
+.works-content .content1 {
+  transform: translate(140px, 100px);
+}
+.works-content .content2 {
+  transform: translate(140px, 100px);
+}
+
+.works-head h1 {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.works-head nav {
+  transform: translateX(510px);
+}
+
+#clients {
+  margin-top: 280px;
+}
+
+#carouselExampleCaptions {
+  width: 100vw;
+  height: 500px;
+  background-color: whitesmoke;
+}
+.carousel-inner .carousel-img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  transform: translateX(640px);
+  margin: 50px 0px;
+  background-color: whitesmoke;
+}
+.carousel-inner .carousel-item h5 {
+  text-align: center;
+  color: black;
+}
+.carousel-inner .carousel-item h4,
+h6 {
+  text-align: center;
+}
+.carousel-inner .carousel-item h4 {
+  transform: translateX(-1px);
+}
+.carousel-inner .carousel-item p {
+  width: 70%;
+  transform: translateX(180px);
+  font-weight: lighter;
+}
+.carousel-inner .carousel-item h6 {
+  color: rgba(0, 0, 0, 0.295);
+}
+.carousel-inner {
+  transform: translateY(80px);
+}
+#carouselExampleCaptions h1 {
+  text-align: center;
+  transform: translateY(70px);
+  font-size: 45px;
+  font-weight: bolder;
+}
+.Interactions {
+  display: flex;
+  justify-content: space-around;
+  margin: 100px 0px;
+}
+.Interactions .content1 .icon,
+.content2 .icon,
+.content3 .icon,
+.content4 .icon {
+  width: 38px;
+  height: 30px;
+  transform: translateX(55px);
+}
+.Interactions .content1 .icon :hover,
+.content2 .icon :hover,
+.content3 .icon :hover,
+.content4 .icon :hover {
+  color: rgb(83, 82, 82);
+  background-color: black;
+  transition: 0.1s ease;
+}
+
+.Interactions .content1 h1,
+.content2 h1,
+.content3 h1,
+.content4 h1 {
+  transform: translateX(40px);
+  font-weight: bolder;
+}
+
+.Interactions .content1 h5,
+.content2 h5,
+.content3 h5,
+.content4 h5 {
+  font-weight: lighter;
+}
+.content3 h5 {
+  transform: translateX(13px);
+}
+
+.carousel-inner .carousel-item .col {
+  display: flex;
+  width: 330px;
+  height: 500px;
+  box-shadow: -1px 3px 5px rgba(0, 0, 0, 0.685);
+  border-radius: 10px;
+  margin: 60px 60px;
+  gap: 20px;
+}
+.carousel-inner .carousel-item .col img {
+  width: 100%;
+  height: 50%;
+  transition: all 0.5s;
+  border-radius: 5px;
+  transform: translateY(10px);
+}
+.carousel-inner .carousel-item .col img:hover {
+  transform: scale(1.04);
+  transition: 0.3s ease;
+}
+
+.col .text {
+  transform: translate(-200px, 140px);
+}
+.col .text h2 {
+  width: 330px;
+  height: 150px;
+  font-weight: lighter;
+  transform: translate(-130px, 130px);
+}
+.col .text h6 {
+  transform: translate(-260px, 120px);
+}
+
+.row .col .text .btn {
+  color: whitesmoke;
+  background-color: black;
+  padding: 6px;
+  width: 128px;
+  border-radius: 6px;
+  transform: translate(-130px, 110px);
+}
+.row .col .text .btn:hover {
+  color: black;
+  background-color: whitesmoke;
+  transition: 0.4s ease;
+}
+
+#blog .carousel-indicators [data-bs-target] {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #869791;
+  position: relative;
+  top: 70px;
+}
+
+#blog {
+  transform: translateY(-150px);
+}
+.container h5 #contact {
+  margin-top: 100px;
+}
+#contact h1 {
+  text-align: center;
+  font-weight: bolder;
+}
+
+.container {
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 80px;
+}
+.container .icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  padding: 7px;
+  background-color: rgba(228, 207, 207, 0.671);
+}
+.container .icon:hover {
+  color: whitesmoke;
+  background-color: rgba(0, 0, 0, 0.801);
+  border-radius: 40%;
+  transition: 0.3s ease;
+}
+
+.container h5 {
+  font-weight: lighter;
+}
+.container .icon,
+h4 {
+  transform: translateX(50px);
+}
+
+.container .address h5 {
+  width: 60%;
+}
+
+.container .email .icon {
+  transform: translateX(59px);
+}
+.container .address .icon {
+  transform: translateX(60px);
+}
+.container .phone .icon {
+  transform: translateX(60px);
+}
+.container .phone h5 {
+  transform: translateX(15px);
+}
+
+.contact-content {
+  margin-top: 80px;
+}
+
+.contact-content .input {
+  width: 100%;
+
+  padding: 10px;
+}
+.contact-content .input input {
+  width: 600px;
+  height: 50px;
+  transform: translateX(45px);
+  border: none;
+  padding: 20px;
+  background-color: whitesmoke;
+  border-radius: 6px;
+  margin: 0px 10px;
+}
+textarea {
+  transform: translateX(62px);
+  background-color: whitesmoke;
+  border: none;
+  padding: 20px;
+  border-radius: 6px;
+  width: 91%;
+  height: 200px;
+}
+.contact-content .btn {
+  color: whitesmoke;
+  background-color: black;
+  padding: 6px;
+  width: 108px;
+  border-radius: 6px;
+  border: none;
+  transform: translate(-1170px, 32px);
+}
+.contact-content .btn:hover {
+  color: black;
+  background-color: whitesmoke;
+  transition: 0.4s ease;
+}
+
+footer {
+  width: 100%;
+  height: 90px;
+  background-color: rgba(0, 0, 0, 0.877);
+  margin-top: 120px;
+  color: whitesmoke;
+  text-align: center;
+  align-content: center;
+  font-weight: lighter;
+}
